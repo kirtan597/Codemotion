@@ -60,7 +60,7 @@ function HomeContent() {
         <Hero />
 
         {/* Algorithm Grid */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div id="algorithms" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           {categoryFilter && (
             <div className="mb-8">
               <button
