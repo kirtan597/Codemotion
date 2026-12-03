@@ -38,8 +38,8 @@ export default function NotFound() {
         </Link>
 
         <p className="mt-6 text-xs text-zinc-500 dark:text-zinc-500">
-          <a href="https://codemotion.dev" className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
-            codemotion.dev
+          <a href="https://codemotionn.netlify.app/" className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+            codemotionn.netlify.app
           </a>
         </p>
       </div>

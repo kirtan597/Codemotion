@@ -10,7 +10,7 @@
 
 **144 algorithms** across **16 categories** with interactive visualizations, step-by-step execution, and real-time complexity analysis.
 
-🌐 **Website**: [codemotion.dev](https://codemotion.dev)
+🌐 **Website**: [codemotionn.netlify.app](https://codemotionn.netlify.app/)
 
 ---
 

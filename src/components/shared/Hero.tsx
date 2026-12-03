@@ -61,12 +61,12 @@ export const Hero: React.FC = () => {
           {/* URL */}
           <div className="pt-4">
             <a
-              href="https://codemotion.dev"
+              href="https://codemotionn.netlify.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 font-mono text-sm transition-colors"
             >
-              <span>codemotion.dev</span>
+              <span>codemotionn.netlify.app</span>
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
               </svg>

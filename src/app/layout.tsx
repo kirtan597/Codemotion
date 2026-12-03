@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://codemotion.dev",
+    url: "https://codemotionn.netlify.app/",
     siteName: "CodeMotion",
     title: "CodeMotion - Interactive Algorithm Visualizer",
     description: "Experience algorithms in motion. 144+ interactive visualizations.",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     description: "Experience algorithms in motion. 144+ interactive visualizations.",
     images: ["/codemotion-logo.svg"],
   },
-  metadataBase: new URL("https://codemotion.dev"),
+  metadataBase: new URL("https://codemotionn.netlify.app/"),
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
