@@ -13,6 +13,7 @@ import { ShareButton } from '@/components/shared/ShareButton';
 import { ExportButton } from '@/components/shared/ExportButton';
 import { LiveRegion } from '@/components/shared/LiveRegion';
 import { Breadcrumb } from '@/components/shared/Breadcrumb';
+
 import { getVisualizer } from '@/components/visualizers';
 import { useAlgorithm } from '@/hooks/useAlgorithm';
 import { usePlayerStore } from '@/store/usePlayerStore';
@@ -128,44 +129,13 @@ export const VisualizerView: React.FC<VisualizerViewProps> = ({
             boxShadow: '0 1px 0 rgba(17, 24, 39, 0.04)',
           }}
         >
-          {/* Left Side - Breadcrumb + Pills */}
+          {/* Left Side - Breadcrumb */}
           <div className="flex items-center gap-3">
-            {/* Breadcrumb - Hidden on mobile */}
-            <div className="hidden md:block">
-              <Breadcrumb
-                category={category}
-                categoryName={definition.categoryName}
-                algorithmName={definition.name}
-              />
-            </div>
-
-            {/* Mobile: Just show algorithm name */}
-            <h1 className="md:hidden text-base font-bold" style={{ color: '#111827' }}>
-              {definition.name}
-            </h1>
-
-            {/* Category Pill */}
-            <span
-              className="text-xs font-medium px-3 py-1.5 transition-smooth"
-              style={{
-                backgroundColor: '#EDE9FE',
-                color: '#6D28D9',
-                borderRadius: 'var(--radius-md)',
-              }}
-            >
-              {definition.categoryName}
-            </span>
-
-            {/* Difficulty Pill */}
-            <span
-              className="text-xs font-medium px-3 py-1.5 transition-smooth"
-              style={{
-                ...getDifficultyStyles(definition.difficulty),
-                borderRadius: 'var(--radius-md)',
-              }}
-            >
-              {definition.difficulty}
-            </span>
+            <Breadcrumb
+              category={category}
+              categoryName={definition.categoryName}
+              algorithmName={definition.name}
+            />
           </div>
 
           {/* Right Side - Metrics + Actions */}
